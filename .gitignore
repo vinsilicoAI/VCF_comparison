@@ -1,0 +1,9 @@
+venv/
+*.pyc
+__pycache__/
+*.vcf
+*.vcf.gz
+results*/
+test*/
+*.ds_store
+*.zip

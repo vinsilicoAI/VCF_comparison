@@ -1,0 +1,6 @@
+pandas
+matplotlib
+seaborn
+upsetplot
+jinja2
+scipy
